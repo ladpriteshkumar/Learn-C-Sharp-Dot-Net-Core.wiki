@@ -15,3 +15,7 @@ top-level statements.
 <ImplicitUsings>enable</ImplicitUsings>
 ```
 [How to check that .NET is already installed](https://learn.microsoft.com/en-us/dotnet/core/install/how-to-detect-installed-versions?pivots=os-windows)
+
+
+### File-based apps
+Beginning with C# 14 and .NET 10, you can create file-based apps, which simplifies building and running C# programs. You use the dotnet run command to run a program contained in a single *.cs file. For example, if the following code is stored in a file named hello-world.cs, you can run it by typing dotnet run hello-world.cs
