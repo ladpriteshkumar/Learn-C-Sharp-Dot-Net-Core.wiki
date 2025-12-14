@@ -1,6 +1,10 @@
 [MicroSoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/)
 # Getting Started With C#
 
+### What is C#
+C# (pronounced C-sharp) is a modern, object-oriented programming language developed by Microsoft. It is widely used for building desktop applications, web applications, cloud services, and games (especially with Unity).
+
+
 Getting Started to Learn C#,
 
 You need to choose IDE to Start Learning C#, You can use Visual Studio, Visual Studio Code.
