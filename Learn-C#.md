@@ -1,7 +1,7 @@
 [MicroSoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/)
 # Getting Started With C#
 
-**What is C# ?**
+**[What is C# ?](https://learn.microsoft.com/en-us/dotnet/csharp/)**
 
 C# (pronounced C-sharp) is a modern, object-oriented programming language developed by Microsoft. It is widely used for building desktop applications, web applications, cloud services, and games (especially with Unity).
 
@@ -16,8 +16,6 @@ DOWNLOAD Visual Studio from Microsoft official site.
 
 # [How to check that .NET is already installed](https://learn.microsoft.com/en-us/dotnet/core/install/how-to-detect-installed-versions?pivots=os-windows)
 
-# What is C# ?
-The C# language is the most popular language for the [.NET platform](https://learn.microsoft.com/en-us/dotnet/csharp/),
 
 # Comments in C#
 ```csharp
