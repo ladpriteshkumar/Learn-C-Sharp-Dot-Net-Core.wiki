@@ -14,7 +14,18 @@ DOWNLOAD Visual Studio from Microsoft official site.
 # What is C# ?
 The C# language is the most popular language for the [.NET platform](https://learn.microsoft.com/en-us/dotnet/csharp/),
 
+# Comments in C#
+```csharp
 
+// This line prints "Hello, World" 
+Console.WriteLine("Hello, World");
+/*
+This
+is 
+Multi Line Comment
+*/
+
+```
 
 
 # top-level statements.
