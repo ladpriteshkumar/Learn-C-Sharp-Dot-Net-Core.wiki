@@ -31,8 +31,6 @@ Multi Line Comment
 ```
 
 
-# top-level statements.
-
 # ImplicitUsings
 ```csharp
 <ImplicitUsings>enable</ImplicitUsings>
