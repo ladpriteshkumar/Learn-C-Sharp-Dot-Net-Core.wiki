@@ -40,6 +40,9 @@ dynamic dynamicValue = "I can change type at runtime"; // resolved at runtime
 //The following keywords are used to declare reference types:
 
 [class](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/class)
+
 [interface](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/interface)
+
 [delegate](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/reference-types#the-delegate-type)
+
 [record](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record)
