@@ -37,7 +37,7 @@ dynamic dynamicValue = "I can change type at runtime"; // resolved at runtime
 
 ```
 
-//The following keywords are used to declare reference types:
+//The following keywords are used to declare reference types (user define Reference Type):
 
 [class](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/class)
 
