@@ -33,5 +33,13 @@ ulong ulongValue = 18000000000; // unsigned 64-bit integer
 object objValue = new object(); // base type for all types
 string strValue = "Hello, World!"; // sequence of characters
 dynamic dynamicValue = "I can change type at runtime"; // resolved at runtime
-delegate void MessageDelegate(string message); // reference to a method
+
+
 ```
+
+//The following keywords are used to declare reference types:
+
+[class](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/class)
+[interface](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/interface)
+[delegate](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/reference-types#the-delegate-type)
+[record](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/record)
