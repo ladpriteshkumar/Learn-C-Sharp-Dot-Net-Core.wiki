@@ -1,6 +1,7 @@
 [Reference](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types)
 
 
+
 # Built in Value Type
 `bool`
 
