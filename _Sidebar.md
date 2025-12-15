@@ -1,1 +1,1 @@
-Getting Started With C#
+[Getting Started With C#](https://github.com/ladpriteshkumar/Learn-C-Sharp-Dot-Net-Core/wiki/Learn-C%23#getting-started-with-c)
