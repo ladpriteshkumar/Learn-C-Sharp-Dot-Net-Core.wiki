@@ -17,6 +17,12 @@ DOWNLOAD Visual Studio from Microsoft official site.
 # [How to check that .NET is already installed](https://learn.microsoft.com/en-us/dotnet/core/install/how-to-detect-installed-versions?pivots=os-windows)
 
 
+# Create Console Application
+To Start Learn c#, Let's Create console application using visual studio.
+
+we can also create console application using `dotnet` command.
+
+
 # Comments in C#
 ```csharp
 
